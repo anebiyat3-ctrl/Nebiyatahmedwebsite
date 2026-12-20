@@ -14,3 +14,15 @@ Prepared for **INSY3061 (Internet Programming I)** individual coursework at Woll
 
 * Multi-section layout covering Home, About, Skills, Projects, Education, Achievements, and Contact[span_14](start_span)[span_14](end_span)[span_15](start_span)[span_15](end_span)
 * Mobile-friendly navigation drawer and adaptive layout[span_16](start_span)[span_16](end_span)[span_17](start_span)[span_17](end_span)
+* Filtering for projects plus a preview modal[span_1](start_span)[span_1](end_span)
+* Form submission check running in the browser[span_2](start_span)[span_2](end_span)
+* Resume file available to save (`assets/CV.pdf`)[span_3](start_span)[span_3](end_span)
+
+## Folder Layout
+
+```text
+index.html
+css/style.css
+js/script.js
+images/
+assets/
