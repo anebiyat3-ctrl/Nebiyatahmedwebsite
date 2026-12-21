@@ -33,3 +33,19 @@ Email: anebiyat3@gmail.com
 Telegram: @Nf_524
 Phone Number: 0989866192
 Location: Ethiopia
+## ABOUT ME
+
+Hello! My name is Nebiyat Ahmed. I am an Information Systems student at Wollo University, Ethiopia.
+
+I am passionate about technology, web development, and computer systems. I enjoy learning new skills, solving problems, and creating useful digital solutions.
+
+## PERSONAL INFORMATION
+
+- Full Name: Nebiyat Ahmed
+- University: Wollo University
+- Department: Information Systems
+- Field of Study: Information Systems
+- Location: Dessie, Ethiopia
+- Occupation: University Student
+- Interests: Web Development, Technology, Programming
+- Skills: HTML, CSS, JavaScript
