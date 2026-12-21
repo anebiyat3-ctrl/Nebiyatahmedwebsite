@@ -29,3 +29,7 @@ assets/
 ## About the project
 
 This repository contains the personal portfolio web application developed by Nebiyat Ahmed as part of the INSY3061 Internet Programming I individual assignment at Wollo University, Kombolcha Institute of Technology[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span). It is structured to present background details, technical skills, academic work, and contact options in a clean, responsive layout[span_5](start_span)[span_5](end_span)[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span).
+Email: anebiyat3@gmail.com
+Telegram: @Nf_524
+Phone Number: 0989866192
+Location: Ethiopia
